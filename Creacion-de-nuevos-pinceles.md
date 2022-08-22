@@ -95,7 +95,7 @@ hay una variable llamada offset que se inicializa con un valor random entre 0 y 
 
 ## Exprimentando con nuevos pinceles
 
-Se puede usar tanto Processing como p5.js (u otras herramientas de programación) para crear nuevos pinceles que luego de puedan incorporar a Andiamo 2. El siguiente bosquejo de ejemplo en el editor online de p5.js:
+Se puede usar tanto Processing como p5.js (u otras herramientas de programación) para crear nuevos pinceles que luego se puedan incorporar a Andiamo 2. El siguiente bosquejo de ejemplo en el editor online de p5.js:
 
 https://editor.p5js.org/codeanticode/sketches/EEURt9RtI
 
