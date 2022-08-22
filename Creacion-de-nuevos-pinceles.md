@@ -99,7 +99,7 @@ Se puede usar tanto Processing como p5.js (u otras herramientas de programación
 
 https://editor.p5js.org/codeanticode/sketches/EEURt9RtI
 
-replica la estructura de dibujo de pincel en Andiamo 2 (que es la misma que en [SINCENTRO WEB](https://github.com/andiamo/sincentro/)), incluyendo la animación de repetición, con lo cual código de dibujo de pincel escrito en versiones derivadas de dicho ejemplo pueden ser incorporadas en Andiamo 2 con facilidad.
+replica la estructura de dibujo de pincel en Andiamo 2 (que es la misma que en [SINCENTRO](https://github.com/andiamo/sincentro/)), incluyendo la animación de repetición, con lo cual código de dibujo de pincel escrito en versiones derivadas de dicho ejemplo pueden ser incorporadas en Andiamo 2 con facilidad.
 
 
 
